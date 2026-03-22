@@ -1,4 +1,3 @@
-
 estudiantes = []
 
 def registrar_estudiante():
