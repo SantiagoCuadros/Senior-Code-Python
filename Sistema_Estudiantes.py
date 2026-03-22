@@ -1,3 +1,4 @@
+
 estudiantes = []
 
 def registrar_estudiante():
@@ -54,7 +55,7 @@ def mostrar_resumen():
     print(f"Promedio general del grupo: {promedio_general:.2f}")
 
 
-# Menú principal
+# Menú principal donde esta el while
 while True:
     print("\n1. Registrar estudiante")
     print("2. Salir")
